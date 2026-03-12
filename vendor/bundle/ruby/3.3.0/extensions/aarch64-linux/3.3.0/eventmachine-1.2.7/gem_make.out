@@ -1,0 +1,19 @@
+current directory: /workspaces/jekyllsites-docker/vendor/bundle/ruby/3.3.0/gems/eventmachine-1.2.7/ext/fastfilereader
+/usr/local/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /workspaces/jekyllsites-docker/vendor/bundle/ruby/3.3.0/gems/eventmachine-1.2.7/ext/fastfilereader
+make -j11 DESTDIR\= sitearchdir\=./.gem.20260311-2180-eu111r sitelibdir\=./.gem.20260311-2180-eu111r clean
+
+current directory: /workspaces/jekyllsites-docker/vendor/bundle/ruby/3.3.0/gems/eventmachine-1.2.7/ext/fastfilereader
+make -j11 DESTDIR\= sitearchdir\=./.gem.20260311-2180-eu111r sitelibdir\=./.gem.20260311-2180-eu111r
+compiling mapper.cpp
+compiling rubymain.cpp
+linking shared-object fastfilereaderext.so
+
+current directory: /workspaces/jekyllsites-docker/vendor/bundle/ruby/3.3.0/gems/eventmachine-1.2.7/ext/fastfilereader
+make -j11 DESTDIR\= sitearchdir\=./.gem.20260311-2180-eu111r sitelibdir\=./.gem.20260311-2180-eu111r install
+/usr/bin/install -c -m 0755 fastfilereaderext.so ./.gem.20260311-2180-eu111r
+
+current directory: /workspaces/jekyllsites-docker/vendor/bundle/ruby/3.3.0/gems/eventmachine-1.2.7/ext/fastfilereader
+make DESTDIR\= sitearchdir\=./.gem.20260311-2180-eu111r sitelibdir\=./.gem.20260311-2180-eu111r clean
