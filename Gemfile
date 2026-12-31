@@ -7,3 +7,4 @@ gem 'redcarpet'
 gem 'jekyll-archives'
 gem 'jekyll-redirect-from'
 gem 'jekyll-paginate'
+gem 'bigdecimal' # liquid needs it; not built in since Ruby 3.4
